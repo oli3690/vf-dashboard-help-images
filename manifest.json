@@ -1,0 +1,196 @@
+{
+ "shots": {
+  "ai": {
+   "width": 2308,
+   "height": 1348,
+   "bytes": 107634,
+   "sha256": "8feaa67f22df0220e0d6959f0b0dc613ebea419b7b7ece5c87763020880ad5f9"
+  },
+  "ai-google": {
+   "width": 2380,
+   "height": 1400,
+   "bytes": 87340,
+   "sha256": "36838b6b28a17fb777d2e5df9851083de839aad9c2b4e2955d0fe1a9e3241938"
+  },
+  "ask-oli": {
+   "width": 952,
+   "height": 612,
+   "bytes": 17230,
+   "sha256": "fc4010d020a4ef5895dbffcf99abe871d9f07afa5d9b1bca61dd030b8029f12e"
+  },
+  "dark-mode": {
+   "width": 428,
+   "height": 428,
+   "bytes": 8404,
+   "sha256": "408356f0c5b9f44e937e4fd93d2992005e9c2abde1c29b1fcd5b2c38fd8c0486"
+  },
+  "generate-report": {
+   "width": 754,
+   "height": 512,
+   "bytes": 19528,
+   "sha256": "c8929cdd7d43ef5bf9c164865a66357dbd6b580e4f4d895c94f4725ff61e44ec"
+  },
+  "headline": {
+   "width": 1156,
+   "height": 410,
+   "bytes": 16088,
+   "sha256": "a046fdbb69e8b0707c27c0acfdee04a8027333f70ffed60cafea7927ac5f92e7"
+  },
+  "keyword-demand": {
+   "width": 1234,
+   "height": 584,
+   "bytes": 19448,
+   "sha256": "ca1f4cf3a2f4064a363a140af035e912b3743a369613fb3b40f4d43a93789948"
+  },
+  "keywords": {
+   "width": 2380,
+   "height": 1720,
+   "bytes": 85434,
+   "sha256": "38f0a47cb7315c8c1e987179d8d75fa56d3a7dbeed86a96dd79c6e2f6a65f5c4"
+  },
+  "local": {
+   "width": 2380,
+   "height": 1720,
+   "bytes": 110280,
+   "sha256": "5c3a6a869a1d9017103cd73f3a2f1d6dfef3837bab4a2b0334c320197c62050c"
+  },
+  "menu": {
+   "width": 500,
+   "height": 1596,
+   "bytes": 30872,
+   "sha256": "19512f357093c2295b5fdc43e80d6235ee1429bad4a3008e0b680695fed38a52"
+  },
+  "month-chooser": {
+   "width": 926,
+   "height": 858,
+   "bytes": 18774,
+   "sha256": "61ad786d99d0571aa09215bee74c7d488eddebc0d0101c1ead44dbdf85c4ae30"
+  },
+  "organic": {
+   "width": 2380,
+   "height": 1720,
+   "bytes": 75844,
+   "sha256": "324b2cf7245173281e4a1e9ac3b8416830a46242f2539ea962ee5ec54d2ee859"
+  },
+  "overview-score": {
+   "width": 2308,
+   "height": 928,
+   "bytes": 53530,
+   "sha256": "6bd5a74e49ae3765a36b8133e339f8724f22804d8db30344edb941cc4fa49e71"
+  },
+  "paid": {
+   "width": 2380,
+   "height": 1720,
+   "bytes": 123846,
+   "sha256": "760b84ab1efc557a76cab823f9f40017a320c10149b513db554f570f3ec24993"
+  },
+  "phone-bar": {
+   "width": 724,
+   "height": 88,
+   "bytes": 4268,
+   "sha256": "f1f71ab2cc8efadec3978874d50ad1c0ecd63afb4fb1cac406811da44766cf31"
+  },
+  "phone-menu": {
+   "width": 780,
+   "height": 1688,
+   "bytes": 35618,
+   "sha256": "735f3043d27eb8051dcb949a85ee186b8acecd1ed6409136ee0e1cb93e1e66f5"
+  },
+  "profile": {
+   "width": 2380,
+   "height": 1800,
+   "bytes": 104154,
+   "sha256": "cb7b5fcb4757938e1d7429f8767a465793fa79931f456299fcdb14202293714c"
+  },
+  "release": {
+   "width": 568,
+   "height": 442,
+   "bytes": 14070,
+   "sha256": "2179fbc4957acf7fac8c62e4439ab805420b8402ddcda24d68e80bb024a1963e"
+  },
+  "reviews": {
+   "width": 2308,
+   "height": 500,
+   "bytes": 26260,
+   "sha256": "0c273dfb6005a7d19f10c5b1c4b34243a8717178748f91a9bac2bbc6c22c05dd"
+  },
+  "score-chart": {
+   "width": 1564,
+   "height": 1098,
+   "bytes": 38170,
+   "sha256": "1523f59d5a7a56c87363604e4616518ed71d480819291138fa1722675a804163"
+  },
+  "score-trend": {
+   "width": 1564,
+   "height": 1062,
+   "bytes": 30238,
+   "sha256": "f9f6822639b9b0c415ce4f5628285419ebb27e0dcbcd1774f05757d493cbf865"
+  },
+  "sign-in": {
+   "width": 880,
+   "height": 1214,
+   "bytes": 29042,
+   "sha256": "44514d7ecf984fabb8026c7a077041bd9f6c106f068d1d4c67830afe7113e8fc"
+  },
+  "since-last": {
+   "width": 2308,
+   "height": 448,
+   "bytes": 35742,
+   "sha256": "adde175147d7a3b097676213b4de7ca6ce8b3a6e476aa5660a4c4e0a117af0df"
+  },
+  "social": {
+   "width": 2380,
+   "height": 1244,
+   "bytes": 69694,
+   "sha256": "dacb63874558d7df1bb44f15965a726699ba98b041d3a6c0addfbd610ea63be9"
+  },
+  "speed": {
+   "width": 2380,
+   "height": 1720,
+   "bytes": 94398,
+   "sha256": "1df2add6417605df9858c6e49719d101249748eabecf83212abbcbd55fa59202"
+  },
+  "summary": {
+   "width": 2308,
+   "height": 442,
+   "bytes": 69764,
+   "sha256": "4b001130fc1100b4d97b1a872e57addd1746fb9fdbc605645e774e5b04516ba6"
+  },
+  "tiles": {
+   "width": 2308,
+   "height": 808,
+   "bytes": 37432,
+   "sha256": "7a4560b7cd046623e08bde7c20d2b656aa5948970a9281058ef33e880d3ca3a6"
+  },
+  "top-searches": {
+   "width": 2308,
+   "height": 926,
+   "bytes": 42240,
+   "sha256": "0157a8cd491493fc8c0ed62d147ff6a32de8f31b9b830c64ef07fe2ddb3749b4"
+  },
+  "visitors": {
+   "width": 2380,
+   "height": 1720,
+   "bytes": 99558,
+   "sha256": "8ef352602f6ea5f2f9de91c3ad0ef621741672461aa56b4412dab84300a7bced"
+  },
+  "where-from": {
+   "width": 2308,
+   "height": 398,
+   "bytes": 25466,
+   "sha256": "6409c92960413b848260208c4900bf7c6ccb198801eab4930b7e7396b564f3ca"
+  },
+  "work": {
+   "width": 2308,
+   "height": 1442,
+   "bytes": 81288,
+   "sha256": "2d4b9559af110581f179afa157e4c9424b33c71f00682ddbca714c6b5b58b76f"
+  },
+  "work-log": {
+   "width": 688,
+   "height": 1330,
+   "bytes": 51118,
+   "sha256": "e7a2e3f72c67f2e4b0ce337e182b347c3b4e3d1c104b8b02310ea84129fbd16c"
+  }
+ }
+}
